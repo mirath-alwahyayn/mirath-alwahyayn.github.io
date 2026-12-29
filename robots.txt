@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mirath-alwahyayn.github.io/mirath-radio/sitemap.xml
