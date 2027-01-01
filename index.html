@@ -4,31 +4,103 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>إذاعة ميراث الوحيين</title>
-<meta name="description" content="الموقع الرسمي لإذاعة ميراث الوحيين: تلاوات القرآن بالروايات ودروس العلماء، مجانًا وبلا إعلانات.">
+<meta name="description" content="إذاعة ميراث الوحيين: قناتان على مدار الساعة، وتلاوات القرآن بالروايات، ودروس العلماء، والمتون نصًا وصوتًا، والمصحف والأذكار. مجانًا وبلا إعلانات.">
+<meta name="theme-color" content="#0e5a4a">
 <meta name="google-site-verification" content="k5wz0m958CpxD8GE1ykSK_YCNx1tKJT9ZPIkofd79Jw">
 <meta property="og:site_name" content="إذاعة ميراث الوحيين">
 <meta property="og:title" content="إذاعة ميراث الوحيين">
 <meta property="og:type" content="website">
+<meta property="og:locale" content="ar">
 <meta property="og:url" content="https://mirath-alwahyayn.github.io/">
 <meta property="og:image" content="https://mirath-alwahyayn.github.io/mirath-radio/og.png">
 <link rel="canonical" href="https://mirath-alwahyayn.github.io/">
 <link rel="icon" href="/mirath-radio/icon-192.png">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"إذاعة ميراث الوحيين","alternateName":["ميراث الوحيين"],"url":"https://mirath-alwahyayn.github.io/","inLanguage":"ar"}</script>
 <style>
+:root{--g:#0e5a4a;--g2:#0a4438;--m:#80e2bf;--a:#f3b74d;--p:#f7fcf9;--t:#0b3a33;--s:#41645a;--l:#cfe2d9}
 *{box-sizing:border-box}
-body{margin:0;min-height:100vh;min-height:100svh;display:flex;align-items:center;justify-content:center;padding:28px 22px;background:#e3eee8;color:#12382d;font-family:"Noto Sans Arabic","Segoe UI",Tahoma,sans-serif;text-align:center;line-height:1.8}
-main{max-width:440px}
-img{width:128px;height:128px;border-radius:28px;display:block;margin:0 auto 22px}
-h1{font-size:30px;line-height:1.4;margin:0 0 8px}
-p{margin:0 0 26px;font-size:17px;color:#3d5f54}
-a{display:block;background:#1f6b54;color:#fff;font-size:20px;font-weight:700;text-decoration:none;padding:14px 26px;border-radius:14px}
-a:focus-visible{outline:3px solid #c98a1b;outline-offset:3px}
+body{margin:0;background:var(--p);color:var(--t);font:400 17px/1.85 Cairo,"Noto Sans Arabic","Segoe UI",Tahoma,sans-serif}
+.w{max-width:940px;margin:0 auto;padding:0 22px}
+.top{background:var(--g);color:var(--p);text-align:center;overflow:hidden}
+.top .w{padding-top:52px}
+h1{margin:0;font-weight:900;font-size:clamp(44px,13vw,92px);line-height:1.35}
+h1 span{display:block;color:var(--a);font-weight:700;font-size:.42em;line-height:1.5}
+.sl{margin:6px 0 0;color:var(--m);font-weight:700;font-size:22px}
+.in{margin:14px auto 26px;max-width:34em}
+.go{display:inline-block;background:var(--a);color:#2b1d00;font-weight:900;font-size:21px;line-height:1.5;text-decoration:none;padding:13px 44px;border-radius:12px}
+.go:hover{background:#ffcb6b}
+a:focus-visible{outline:3px solid #fff;box-shadow:0 0 0 6px #c98a1b;outline-offset:2px}
+.top svg{display:block;width:min(100%,520px);margin:30px auto -1px}
+section{padding:46px 0 6px}
+h2{margin:0 0 4px;font-size:28px;font-weight:900;line-height:1.5}
+.n{margin:0 0 20px;color:var(--s)}
+.ch{display:grid;gap:34px}
+h3{margin:0 0 2px;font-size:20px;font-weight:700}
+.ch p{margin:0 0 10px;color:var(--s);font-size:16px}
+ol.j{list-style:none;margin:0;padding:0;border-inline-start:3px solid var(--m)}
+ol.j li{position:relative;display:grid;grid-template-columns:104px 1fr;padding:6px 18px 6px 0}
+ol.j li::before{content:"";position:absolute;inset-inline-start:-8px;top:15px;width:13px;height:13px;border-radius:50%;background:var(--a);border:3px solid var(--p)}
+ol.j b{color:var(--g);font-variant-numeric:tabular-nums}
+dl{margin:0}
+dl div{border-top:1px solid var(--l);padding:11px 0}
+dt{font-weight:700;font-size:18px}
+dd{margin:0;color:var(--s)}
+.ins{display:grid;gap:22px}
+.ins ol{margin:0;padding-inline-start:1.3em}
+.fo{background:var(--g2);color:var(--p);margin-top:46px;padding:34px 0 38px;text-align:center}
+.fo nav{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 30px}
+.fo nav a{color:var(--m);font-weight:700;font-size:18px;padding:8px 4px}
+.fo p{margin:14px 0 0;font-size:16px;color:#c9e5da}
+@media(min-width:720px){.ch,.ins{grid-template-columns:1fr 1fr;gap:48px}dl{display:grid;grid-template-columns:1fr 1fr;column-gap:48px}section{padding-top:60px}}
 </style>
 </head>
-<body><main>
-<img src="/mirath-radio/icon-192.png" alt="">
-<h1>إذاعة ميراث الوحيين</h1>
-<p>تلاوات القرآن بالروايات ودروس العلماء، مجانًا وبلا إعلانات.</p>
-<a href="/mirath-radio/">افتح الإذاعة</a>
-</main></body>
+<body>
+<header class="top"><div class="w">
+<h1><span>إذاعة</span>ميراث الوحيين</h1>
+<p class="sl">أثيرٌ وأثَر</p>
+<p class="in">تلاوات القرآن بالروايات، ودروس العلماء وطلاب العلم، تسمعها في قناتين، أو تختار منها ما تشاء. مجانًا وبلا إعلانات.</p>
+<a class="go" href="/mirath-radio/">افتح الإذاعة</a>
+<svg viewBox="0 0 520 236" aria-hidden="true" fill="none" stroke-linecap="round"><path d="M100 118A212 212 0 0 1 420 118" stroke="#358871" stroke-width="20"/><path d="M146 148A154 154 0 0 1 374 148" stroke="#80e2bf" stroke-width="20"/><path d="M194 178A92 92 0 0 1 326 178" stroke="#80e2bf" stroke-width="20"/><circle cx="260" cy="196" r="19" fill="#f3b74d"/><path d="M8 236C70 198 196 200 260 236C324 200 450 198 512 236Z" fill="#f7fcf9"/></svg>
+</div></header>
+<main class="w">
+<section>
+<h2>قناتان على مدار الساعة</h2>
+<p class="n">من البرامج اليومية، بتوقيت ليبيا. ويتخللها الأذان، وتلاوات وكلمات قصيرة، وللجمعة والمواسم برنامج خاص.</p>
+<div class="ch">
+<div><h3>القناة الأولى</h3><p>العلوم الشرعية من دروس العلماء</p>
+<ol class="j"><li><b>1:00</b>تلاوات القراء والعلماء</li><li><b>5:00</b>التفسير</li><li><b>7:00</b>فقه الأسماء الحسنى</li><li><b>8:00</b>العقيدة</li><li><b>11:00</b>زاد طالب العلم</li><li><b>12:00</b>الحديث</li><li><b>15:00</b>الفقه</li><li><b>بعد المغرب</b>السيرة وسير العلماء</li><li><b>21:15</b>من نوادر المسجد الحرام</li><li><b>23:00</b>الشمائل والسيرة النبوية</li></ol></div>
+<div><h3>القناة الثانية</h3><p>للأسرة والمرأة المسلمة</p>
+<ol class="j"><li><b>1:00</b>تلاوات</li><li><b>5:00</b>تفسير السور القصيرة</li><li><b>8:00</b>الأسرة وتربية الأولاد</li><li><b>9:00</b>درس العقيدة</li><li><b>10:00</b>زاد طالب العلم</li><li><b>12:00</b>فتاوى النساء</li><li><b>15:00</b>فقه المرأة، والزفاف والنكاح</li><li><b>بعد المغرب</b>أمهات المؤمنين والصحابيات</li><li><b>بعد العشاء</b>مواعظ ورقائق</li><li><b>23:00</b>قصص الأنبياء وفضائل الصحابة</li></ol></div>
+</div>
+</section>
+<section>
+<h2>وفي الإذاعة أيضًا</h2>
+<p class="n">تفتح ما شئت منها في أي وقت، وتكمل من حيث توقفت.</p>
+<dl>
+<div><dt>القرآن الكريم</dt><dd>تلاوات القراء بالروايات، والتفسير الصوتي، وترجمة معاني القرآن.</dd></div>
+<div><dt>دروس العلماء وطلاب العلم</dt><dd>شروح ومحاضرات وفتاوى وخطب ومواعظ، ونوادر المسجد الحرام.</dd></div>
+<div><dt>المتون العلمية</dt><dd>متون طالب العلم تقرؤها وتسمعها، مع شروحها والكتب الصوتية والقصائد.</dd></div>
+<div><dt>المرأة المسلمة</dt><dd>دروس وفتاوى تخص المرأة والأسرة.</dd></div>
+<div><dt>المصحف</dt><dd>مصحف كامل برواية قالون عن نافع.</dd></div>
+<div><dt>الأذكار والمواقيت والقبلة</dt><dd>أذكار من حصن المسلم، وأوقات الصلاة واتجاه القبلة حيث كنت.</dd></div>
+<div><dt>الإذاعات المباشرة</dt><dd>إذاعات القرآن والعلم، وتنبيه عند بدء دروس المشايخ المباشرة.</dd></div>
+<div><dt>البحث في الدروس</dt><dd>تكتب المسألة أو اسم الكتاب فيظهر الدرس، ثم تشاركه برابط.</dd></div>
+</dl>
+</section>
+<section>
+<h2>ثبّتها على هاتفك</h2>
+<p class="n">تعمل من المتصفح مباشرة، وتثبيتها يضع أيقونتها بين تطبيقاتك.</p>
+<div class="ins">
+<div><h3>أندرويد</h3><ol><li>افتح الإذاعة في متصفح كروم.</li><li>اضغط النقاط الثلاث في الأعلى.</li><li>اختر «إضافة إلى الشاشة الرئيسية».</li></ol></div>
+<div><h3>آيفون</h3><ol><li>افتح الإذاعة في متصفح سفاري.</li><li>اضغط زر المشاركة.</li><li>اختر «إضافة إلى الشاشة الرئيسية».</li></ol></div>
+</div>
+</section>
+</main>
+<footer class="fo"><div class="w">
+<nav aria-label="حسابات الإذاعة"><a href="https://t.me/mirath_alwahyayn">قناة تلجرام</a><a href="https://www.youtube.com/@mirath_alwahyayn">قناة يوتيوب</a><a href="https://www.facebook.com/mirath.alwahyayn">صفحة فيسبوك</a></nav>
+<p>إذاعة ميراث الوحيين: مجانية، بلا إعلانات ولا تسجيل.</p>
+</div></footer>
+</body>
 </html>
